@@ -18,6 +18,7 @@ API 默认监听 `127.0.0.1:19833`。本地 CLI 操作通过 `python3 -m app com
 
 - **钻孔测深基准**。孔自己的测深零点必须保留。在孔号对不上时隔离整孔数据。。写入 `register-bore`，查询 `list-bore`，操作 `bore-datum`, `isolate-bore`。
 - **取芯照片段**。取芯率和原孔天然边界参与照片段注册。。写入 `ingest-core`，查询 `list-core`，操作 `core-continuity`。
+- **取芯备料配对**。同孔照片段按段号配成预计长度合计恰为整厘米的对，整厘米额度逐段对账并定下本班能做的试验；一对岩芯只能一个班占用，原班重试不重复占用，孔隔离时新领料暂停但已领归属不变。。写入 `claim-core-stock`，查询 `core-stocking`。
 - **照片比例校尺**。像素定位通过偏移及残差计算一个可核对的区间。。写入 `measure-tile`，查询 `list-survey`，操作 `pixel-from-depth`, `void-survey`。
 - **跨井旁证条件**。只比较不同孔且岩性相同的区间，以重叠百分比和复测残差排序。。写入 `open-rock-query`，查询 `list-brief`，操作 `compare-rock-windows`。
 - **交付旁证票**。旁证交付保留孔号、原坐标系和复测版次，查询时重验约束。。写入 `file-rock-reference`，查询 `list-reference`，操作 `print-rock-reference`。
@@ -30,6 +31,8 @@ python3 -m app call compare-rock-windows --role viewer --body '{"record_id": "J-
 python3 -m app call print-rock-reference --role viewer --body '{"record_id": "E-41"}'
 python3 -m app call isolate-bore --role admin --body '{"record_id": "BH-X2", "expected": 1}'
 python3 -m app call print-rock-reference --role viewer --body '{"record_id": "E-41"}'
+python3 -m app call core-stocking --role viewer --body '{"record_id": "K3-011"}'
+python3 -m app call claim-core-stock --role operator --body '{"segments": ["K3-011", "K3-012"], "shift": "morning"}'
 ```
 
 示例记录和验证命令在 `fixtures/`、`tests/`。授权边界和动作返回的记录版次均可从 HTTP 响应核查。

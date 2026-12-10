@@ -88,5 +88,1424 @@
       "reviewer": "高弈",
       "max_residual": 8
     }
+  ],
+  [
+    "register-bore",
+    {
+      "record_id": "BH-K3",
+      "site": "Hollow-W",
+      "final_cm": 18000,
+      "collar_cm": 160,
+      "datum": "kelly",
+      "condition": "charted"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-011",
+      "bore": "BH-K3",
+      "top_cm": 1000,
+      "bottom_cm": 1102,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-012",
+      "bore": "BH-K3",
+      "top_cm": 1102,
+      "bottom_cm": 1204,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-021",
+      "bore": "BH-K3",
+      "top_cm": 1204,
+      "bottom_cm": 1306,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-022",
+      "bore": "BH-K3",
+      "top_cm": 1306,
+      "bottom_cm": 1408,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-031",
+      "bore": "BH-K3",
+      "top_cm": 1408,
+      "bottom_cm": 1510,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-032",
+      "bore": "BH-K3",
+      "top_cm": 1510,
+      "bottom_cm": 1612,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-041",
+      "bore": "BH-K3",
+      "top_cm": 1612,
+      "bottom_cm": 1714,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-042",
+      "bore": "BH-K3",
+      "top_cm": 1714,
+      "bottom_cm": 1816,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-051",
+      "bore": "BH-K3",
+      "top_cm": 1816,
+      "bottom_cm": 1918,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-052",
+      "bore": "BH-K3",
+      "top_cm": 1918,
+      "bottom_cm": 2020,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-061",
+      "bore": "BH-K3",
+      "top_cm": 2020,
+      "bottom_cm": 2122,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-062",
+      "bore": "BH-K3",
+      "top_cm": 2122,
+      "bottom_cm": 2224,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-071",
+      "bore": "BH-K3",
+      "top_cm": 2224,
+      "bottom_cm": 2326,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-072",
+      "bore": "BH-K3",
+      "top_cm": 2326,
+      "bottom_cm": 2428,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-081",
+      "bore": "BH-K3",
+      "top_cm": 2428,
+      "bottom_cm": 2530,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-082",
+      "bore": "BH-K3",
+      "top_cm": 2530,
+      "bottom_cm": 2632,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-091",
+      "bore": "BH-K3",
+      "top_cm": 2632,
+      "bottom_cm": 2734,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-092",
+      "bore": "BH-K3",
+      "top_cm": 2734,
+      "bottom_cm": 2836,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-101",
+      "bore": "BH-K3",
+      "top_cm": 2836,
+      "bottom_cm": 2938,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-102",
+      "bore": "BH-K3",
+      "top_cm": 2938,
+      "bottom_cm": 3040,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-111",
+      "bore": "BH-K3",
+      "top_cm": 3040,
+      "bottom_cm": 3142,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-112",
+      "bore": "BH-K3",
+      "top_cm": 3142,
+      "bottom_cm": 3244,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-121",
+      "bore": "BH-K3",
+      "top_cm": 3244,
+      "bottom_cm": 3346,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-122",
+      "bore": "BH-K3",
+      "top_cm": 3346,
+      "bottom_cm": 3448,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-131",
+      "bore": "BH-K3",
+      "top_cm": 3448,
+      "bottom_cm": 3550,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-132",
+      "bore": "BH-K3",
+      "top_cm": 3550,
+      "bottom_cm": 3652,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-141",
+      "bore": "BH-K3",
+      "top_cm": 3652,
+      "bottom_cm": 3754,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-142",
+      "bore": "BH-K3",
+      "top_cm": 3754,
+      "bottom_cm": 3856,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-151",
+      "bore": "BH-K3",
+      "top_cm": 3856,
+      "bottom_cm": 3958,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-152",
+      "bore": "BH-K3",
+      "top_cm": 3958,
+      "bottom_cm": 4060,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-161",
+      "bore": "BH-K3",
+      "top_cm": 4060,
+      "bottom_cm": 4162,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-162",
+      "bore": "BH-K3",
+      "top_cm": 4162,
+      "bottom_cm": 4264,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-171",
+      "bore": "BH-K3",
+      "top_cm": 4264,
+      "bottom_cm": 4366,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-172",
+      "bore": "BH-K3",
+      "top_cm": 4366,
+      "bottom_cm": 4468,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-181",
+      "bore": "BH-K3",
+      "top_cm": 4468,
+      "bottom_cm": 4570,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-182",
+      "bore": "BH-K3",
+      "top_cm": 4570,
+      "bottom_cm": 4672,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-191",
+      "bore": "BH-K3",
+      "top_cm": 4672,
+      "bottom_cm": 4774,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-192",
+      "bore": "BH-K3",
+      "top_cm": 4774,
+      "bottom_cm": 4876,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-201",
+      "bore": "BH-K3",
+      "top_cm": 4876,
+      "bottom_cm": 4978,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-202",
+      "bore": "BH-K3",
+      "top_cm": 4978,
+      "bottom_cm": 5080,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-211",
+      "bore": "BH-K3",
+      "top_cm": 5080,
+      "bottom_cm": 5182,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-212",
+      "bore": "BH-K3",
+      "top_cm": 5182,
+      "bottom_cm": 5284,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-221",
+      "bore": "BH-K3",
+      "top_cm": 5284,
+      "bottom_cm": 5386,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-222",
+      "bore": "BH-K3",
+      "top_cm": 5386,
+      "bottom_cm": 5488,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-231",
+      "bore": "BH-K3",
+      "top_cm": 5488,
+      "bottom_cm": 5590,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-232",
+      "bore": "BH-K3",
+      "top_cm": 5590,
+      "bottom_cm": 5692,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-241",
+      "bore": "BH-K3",
+      "top_cm": 5692,
+      "bottom_cm": 5794,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-242",
+      "bore": "BH-K3",
+      "top_cm": 5794,
+      "bottom_cm": 5896,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-251",
+      "bore": "BH-K3",
+      "top_cm": 5896,
+      "bottom_cm": 5998,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-252",
+      "bore": "BH-K3",
+      "top_cm": 5998,
+      "bottom_cm": 6100,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-261",
+      "bore": "BH-K3",
+      "top_cm": 6100,
+      "bottom_cm": 6202,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-262",
+      "bore": "BH-K3",
+      "top_cm": 6202,
+      "bottom_cm": 6304,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-271",
+      "bore": "BH-K3",
+      "top_cm": 6304,
+      "bottom_cm": 6406,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-272",
+      "bore": "BH-K3",
+      "top_cm": 6406,
+      "bottom_cm": 6508,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-281",
+      "bore": "BH-K3",
+      "top_cm": 6508,
+      "bottom_cm": 6610,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-282",
+      "bore": "BH-K3",
+      "top_cm": 6610,
+      "bottom_cm": 6712,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-291",
+      "bore": "BH-K3",
+      "top_cm": 6712,
+      "bottom_cm": 6814,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-292",
+      "bore": "BH-K3",
+      "top_cm": 6814,
+      "bottom_cm": 6916,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-301",
+      "bore": "BH-K3",
+      "top_cm": 6916,
+      "bottom_cm": 7018,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-302",
+      "bore": "BH-K3",
+      "top_cm": 7018,
+      "bottom_cm": 7120,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-311",
+      "bore": "BH-K3",
+      "top_cm": 7120,
+      "bottom_cm": 7222,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-312",
+      "bore": "BH-K3",
+      "top_cm": 7222,
+      "bottom_cm": 7324,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-321",
+      "bore": "BH-K3",
+      "top_cm": 7324,
+      "bottom_cm": 7426,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-322",
+      "bore": "BH-K3",
+      "top_cm": 7426,
+      "bottom_cm": 7528,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-331",
+      "bore": "BH-K3",
+      "top_cm": 7528,
+      "bottom_cm": 7630,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-332",
+      "bore": "BH-K3",
+      "top_cm": 7630,
+      "bottom_cm": 7732,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-341",
+      "bore": "BH-K3",
+      "top_cm": 7732,
+      "bottom_cm": 7834,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-342",
+      "bore": "BH-K3",
+      "top_cm": 7834,
+      "bottom_cm": 7936,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-351",
+      "bore": "BH-K3",
+      "top_cm": 7936,
+      "bottom_cm": 8038,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-352",
+      "bore": "BH-K3",
+      "top_cm": 8038,
+      "bottom_cm": 8140,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-361",
+      "bore": "BH-K3",
+      "top_cm": 8140,
+      "bottom_cm": 8242,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-362",
+      "bore": "BH-K3",
+      "top_cm": 8242,
+      "bottom_cm": 8344,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-371",
+      "bore": "BH-K3",
+      "top_cm": 8344,
+      "bottom_cm": 8446,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-372",
+      "bore": "BH-K3",
+      "top_cm": 8446,
+      "bottom_cm": 8548,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-381",
+      "bore": "BH-K3",
+      "top_cm": 8548,
+      "bottom_cm": 8650,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-382",
+      "bore": "BH-K3",
+      "top_cm": 8650,
+      "bottom_cm": 8752,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-391",
+      "bore": "BH-K3",
+      "top_cm": 8752,
+      "bottom_cm": 8854,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-392",
+      "bore": "BH-K3",
+      "top_cm": 8854,
+      "bottom_cm": 8956,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-401",
+      "bore": "BH-K3",
+      "top_cm": 8956,
+      "bottom_cm": 9058,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-402",
+      "bore": "BH-K3",
+      "top_cm": 9058,
+      "bottom_cm": 9160,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-411",
+      "bore": "BH-K3",
+      "top_cm": 9160,
+      "bottom_cm": 9262,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-412",
+      "bore": "BH-K3",
+      "top_cm": 9262,
+      "bottom_cm": 9364,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-421",
+      "bore": "BH-K3",
+      "top_cm": 9364,
+      "bottom_cm": 9466,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-422",
+      "bore": "BH-K3",
+      "top_cm": 9466,
+      "bottom_cm": 9568,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-431",
+      "bore": "BH-K3",
+      "top_cm": 9568,
+      "bottom_cm": 9670,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-432",
+      "bore": "BH-K3",
+      "top_cm": 9670,
+      "bottom_cm": 9772,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-441",
+      "bore": "BH-K3",
+      "top_cm": 9772,
+      "bottom_cm": 9874,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-442",
+      "bore": "BH-K3",
+      "top_cm": 9874,
+      "bottom_cm": 9976,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-451",
+      "bore": "BH-K3",
+      "top_cm": 9976,
+      "bottom_cm": 10078,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-452",
+      "bore": "BH-K3",
+      "top_cm": 10078,
+      "bottom_cm": 10180,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-461",
+      "bore": "BH-K3",
+      "top_cm": 10180,
+      "bottom_cm": 10282,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-462",
+      "bore": "BH-K3",
+      "top_cm": 10282,
+      "bottom_cm": 10384,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-471",
+      "bore": "BH-K3",
+      "top_cm": 10384,
+      "bottom_cm": 10486,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-472",
+      "bore": "BH-K3",
+      "top_cm": 10486,
+      "bottom_cm": 10588,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-481",
+      "bore": "BH-K3",
+      "top_cm": 10588,
+      "bottom_cm": 10690,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-482",
+      "bore": "BH-K3",
+      "top_cm": 10690,
+      "bottom_cm": 10792,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-491",
+      "bore": "BH-K3",
+      "top_cm": 10792,
+      "bottom_cm": 10894,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-492",
+      "bore": "BH-K3",
+      "top_cm": 10894,
+      "bottom_cm": 10996,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-501",
+      "bore": "BH-K3",
+      "top_cm": 10996,
+      "bottom_cm": 11098,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-502",
+      "bore": "BH-K3",
+      "top_cm": 11098,
+      "bottom_cm": 11200,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-511",
+      "bore": "BH-K3",
+      "top_cm": 11200,
+      "bottom_cm": 11302,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-512",
+      "bore": "BH-K3",
+      "top_cm": 11302,
+      "bottom_cm": 11404,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-521",
+      "bore": "BH-K3",
+      "top_cm": 11404,
+      "bottom_cm": 11506,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-522",
+      "bore": "BH-K3",
+      "top_cm": 11506,
+      "bottom_cm": 11608,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-531",
+      "bore": "BH-K3",
+      "top_cm": 11608,
+      "bottom_cm": 11710,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-532",
+      "bore": "BH-K3",
+      "top_cm": 11710,
+      "bottom_cm": 11812,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-541",
+      "bore": "BH-K3",
+      "top_cm": 11812,
+      "bottom_cm": 11914,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-542",
+      "bore": "BH-K3",
+      "top_cm": 11914,
+      "bottom_cm": 12016,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-551",
+      "bore": "BH-K3",
+      "top_cm": 12016,
+      "bottom_cm": 12118,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-552",
+      "bore": "BH-K3",
+      "top_cm": 12118,
+      "bottom_cm": 12220,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-561",
+      "bore": "BH-K3",
+      "top_cm": 12220,
+      "bottom_cm": 12322,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-562",
+      "bore": "BH-K3",
+      "top_cm": 12322,
+      "bottom_cm": 12424,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-571",
+      "bore": "BH-K3",
+      "top_cm": 12424,
+      "bottom_cm": 12526,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-572",
+      "bore": "BH-K3",
+      "top_cm": 12526,
+      "bottom_cm": 12628,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-581",
+      "bore": "BH-K3",
+      "top_cm": 12628,
+      "bottom_cm": 12730,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-582",
+      "bore": "BH-K3",
+      "top_cm": 12730,
+      "bottom_cm": 12832,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-591",
+      "bore": "BH-K3",
+      "top_cm": 12832,
+      "bottom_cm": 12934,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-592",
+      "bore": "BH-K3",
+      "top_cm": 12934,
+      "bottom_cm": 13036,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-601",
+      "bore": "BH-K3",
+      "top_cm": 13036,
+      "bottom_cm": 13138,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-602",
+      "bore": "BH-K3",
+      "top_cm": 13138,
+      "bottom_cm": 13240,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-611",
+      "bore": "BH-K3",
+      "top_cm": 13240,
+      "bottom_cm": 13342,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-612",
+      "bore": "BH-K3",
+      "top_cm": 13342,
+      "bottom_cm": 13444,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-621",
+      "bore": "BH-K3",
+      "top_cm": 13444,
+      "bottom_cm": 13546,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-622",
+      "bore": "BH-K3",
+      "top_cm": 13546,
+      "bottom_cm": 13648,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-631",
+      "bore": "BH-K3",
+      "top_cm": 13648,
+      "bottom_cm": 13750,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-632",
+      "bore": "BH-K3",
+      "top_cm": 13750,
+      "bottom_cm": 13852,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-641",
+      "bore": "BH-K3",
+      "top_cm": 13852,
+      "bottom_cm": 13954,
+      "recovery": 75,
+      "rock": "shale"
+    }
+  ],
+  [
+    "ingest-core",
+    {
+      "record_id": "K3-642",
+      "bore": "BH-K3",
+      "top_cm": 13954,
+      "bottom_cm": 14056,
+      "recovery": 75,
+      "rock": "sandstone"
+    }
   ]
 ]

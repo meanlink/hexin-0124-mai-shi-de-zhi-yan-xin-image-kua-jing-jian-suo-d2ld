@@ -26,7 +26,7 @@ def seed(conn):
 
 def demo(conn):
     results = []
-    for route, role, body in [('compare-rock-windows', 'viewer', {'record_id': 'J-7'}), ('print-rock-reference', 'viewer', {'record_id': 'E-41'}), ('isolate-bore', 'admin', {'record_id': 'BH-X2', 'expected': 1}), ('print-rock-reference', 'viewer', {'record_id': 'E-41'})]:
+    for route, role, body in [('compare-rock-windows', 'viewer', {'record_id': 'J-7'}), ('print-rock-reference', 'viewer', {'record_id': 'E-41'}), ('isolate-bore', 'admin', {'record_id': 'BH-X2', 'expected': 1}), ('print-rock-reference', 'viewer', {'record_id': 'E-41'}), ('core-stocking', 'viewer', {'record_id': 'K3-011'}), ('claim-core-stock', 'operator', {'segments': ['K3-011', 'K3-012'], 'shift': 'morning'}), ('claim-core-stock', 'operator', {'segments': ['K3-011', 'K3-012'], 'shift': 'evening'})]:
         try:
             result = OPERATIONS[route][0](conn, body, role)
         except BusinessError as error:

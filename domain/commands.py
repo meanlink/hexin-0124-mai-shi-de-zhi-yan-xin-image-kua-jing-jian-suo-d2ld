@@ -1,10 +1,12 @@
 """Operations exposed to the HTTP and local CLI dispatchers."""
-from domain import bore, core, survey, brief, reference
+from domain import bore, core, survey, brief, reference, stock
 
 OPERATIONS = {
     'bore-datum': (bore.baseline, ("admin", "operator", "viewer")),
+    'claim-core-stock': (stock.claim, ("admin", "operator")),
     'compare-rock-windows': (brief.preview, ("admin", "operator", "viewer")),
     'core-continuity': (core.coverage, ("admin", "operator", "viewer")),
+    'core-stocking': (stock.plan, ("admin", "operator", "viewer")),
     'file-rock-reference': (reference.create, ("admin", "operator")),
     'history-bore': (bore.history, ("admin", "operator")),
     'history-brief': (brief.history, ("admin", "operator")),
@@ -26,4 +28,4 @@ OPERATIONS = {
     'void-survey': (survey.change, ("admin",)),
 }
 
-NO_REPLAY = ('bore-datum', 'compare-rock-windows', 'core-continuity', 'history-bore', 'history-brief', 'history-core', 'history-reference', 'history-survey', 'list-bore', 'list-brief', 'list-core', 'list-reference', 'list-survey', 'pixel-from-depth', 'print-rock-reference')
+NO_REPLAY = ('bore-datum', 'compare-rock-windows', 'core-continuity', 'core-stocking', 'history-bore', 'history-brief', 'history-core', 'history-reference', 'history-survey', 'list-bore', 'list-brief', 'list-core', 'list-reference', 'list-survey', 'pixel-from-depth', 'print-rock-reference')
